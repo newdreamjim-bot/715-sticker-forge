@@ -1,0 +1,46 @@
+<view class="container">
+  <view class="card">
+    <text class="label">一句话描述表情</text>
+    <input
+      class="input"
+      placeholder="例如：一只戴墨镜的猫"
+      value="{{prompt}}"
+      bindinput="onPromptInput"
+      maxlength="50"
+    />
+  </view>
+
+  <view class="card">
+    <text class="label">素材（可选）</text>
+    <view class="material-row">
+      <image
+        wx:if="{{materialPath}}"
+        class="material-thumb"
+        src="{{materialPath}}"
+        mode="aspectFill"
+      />
+      <button class="btn-mini" size="mini" bindtap="onChooseMaterial">
+        {{materialPath ? '重选' : '选图'}}
+      </button>
+    </view>
+  </view>
+
+  <button
+    class="btn-primary"
+    loading="{{generating}}"
+    disabled="{{generating || !prompt}}"
+    bindtap="onGenerate"
+  >
+    {{generating ? '生成中…' : '生成表情'}}
+  </button>
+
+  <view class="card result" wx:if="{{resultPath}}">
+    <text class="label">结果（240×240）</text>
+    <image class="result-img" src="{{resultPath}}" mode="aspectFit" />
+    <view class="result-actions">
+      <button class="btn-mini" size="mini" bindtap="onSaveToAlbum">存到相册</button>
+      <button class="btn-mini" size="mini" open-type="share">分享</button>
+    </view>
+    <text class="tip">保存到相册后，在微信聊天里从相册选这张图发送即可</text>
+  </view>
+</view>

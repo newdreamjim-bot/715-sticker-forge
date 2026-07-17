@@ -1,0 +1,72 @@
+.container {
+  padding: 24rpx;
+  box-sizing: border-box;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin-bottom: 24rpx;
+}
+
+.label {
+  display: block;
+  font-size: 28rpx;
+  color: #333;
+  margin-bottom: 16rpx;
+}
+
+.input {
+  border: 1rpx solid #e5e5e5;
+  border-radius: 12rpx;
+  padding: 20rpx;
+  font-size: 28rpx;
+}
+
+.material-row {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+}
+
+.material-thumb {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 12rpx;
+  background: #f0f0f0;
+}
+
+.btn-mini {
+  margin: 0;
+}
+
+.btn-primary {
+  background: #07c160;
+  color: #fff;
+  border-radius: 16rpx;
+  font-size: 32rpx;
+}
+
+.result-img {
+  width: 240rpx;
+  height: 240rpx;
+  border-radius: 12rpx;
+  background: #f0f0f0;
+  display: block;
+  margin: 0 auto 16rpx;
+}
+
+.result-actions {
+  display: flex;
+  justify-content: center;
+  gap: 24rpx;
+  margin-bottom: 12rpx;
+}
+
+.tip {
+  display: block;
+  font-size: 24rpx;
+  color: #999;
+  text-align: center;
+}
